@@ -1,19 +1,20 @@
 # Web Scraping Project 🕸️
 
 ## 📌 Description
-This project demonstrates web scraping using Python.
+This project demonstrates web scraping using Python to extract and process data from websites.
 
 ## 📂 Files
 - `deep learning task.ipynb` → Notebook containing the scraping code
 
 ## ⚙️ Tools Used
 - Python
-- BeautifulSoup / Requests (لو مستخدماهم)
-- Pandas
+- requests
+- BeautifulSoup (bs4)
+- pandas
 
 ## 🚀 How to Run
-1. Open the notebook in Jupyter or Google Colab
-2. Run all cells
+1. Open the notebook in Jupyter Notebook or Google Colab
+2. Run all cells step by step
 
 ## 👩‍💻 Author
 Walaa
